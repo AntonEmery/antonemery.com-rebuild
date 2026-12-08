@@ -20,7 +20,6 @@ pnpm-debug.log*
 # macOS-specific files
 .DS_Store
 
-public/audio
-public/tabs
+src/assets
 
 resume.txt
